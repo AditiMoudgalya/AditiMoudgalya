@@ -1,29 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1200"
-     height="190"
-     viewBox="0 0 1200 190">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140">
 
   <!-- Background -->
-  <rect width="1200" height="190" fill="#1B3D1B"/>
+  <rect width="1200" height="140" fill="#1B3D1B"/>
 
-  <!-- Greeting -->
-  <text x="600" y="82"
+  <!-- Professional Identity -->
+  <text x="600" y="70"
+        dominant-baseline="central"
         text-anchor="middle"
         font-family="Palatino Linotype, Palatino, serif"
-        font-size="48"
+        font-size="36"
         font-weight="400"
-        fill="#DBBC76">
-    Hello, I am Aditi Moudgalya !!
-  </text>
-
-  <!-- Designation -->
-  <text x="600" y="132"
-        text-anchor="middle"
-        font-family="Palatino Linotype, Palatino, serif"
-        font-size="28"
-        font-weight="400"
-        fill="#DBBC76">
-    Associate Product Manager | CSPO
-  </text>
+        fill="#DBBC76">Aditi Moudgalya – Associate Product Manager | CSPO</text>
 
 </svg>
