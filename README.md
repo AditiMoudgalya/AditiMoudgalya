@@ -2,11 +2,7 @@
 <!-- PROFILE BANNER -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=1B3D1B&height=180&text=Hi%2C%20I%27m%20Aditi%21&fontColor=F8F7ED&fontSize=45&fontAlignY=38&desc=Product%20Management%20%7C%20Generative%20%26%20Agentic%20AI&descSize=18&descAlignY=70" width="100%" alt="Aditi Moudgalya"/>
-</p>
-
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=AditiMoudgalya&label=Profile%20Views&color=1B3D1B&style=flat-square" alt="Profile Views"/>
+  <img src="./banner.svg" width="100%" alt="Aditi Moudgalya"/>
 </p>
 
 <!-- ABOUT ME -->
@@ -108,6 +104,8 @@ I ground product decisions in the 'why', bake pre-emptiveness into the product e
   <em>Thank you for visiting my portfolio.</em>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=1B3D1B&height=12" width="100%" alt=""/>
+<!-- PROFILE VISITOR COUNTER -->
+
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=AditiMoudgalya&label=Profile%20Views&color=1B3D1B&style=flat-square" alt="Profile Views"/>
 </p>
