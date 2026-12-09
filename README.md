@@ -16,6 +16,7 @@
 ## What I Bring to the Table
 
 I ground product decisions in the 'why', bake pre-emptiveness into the product experience, culminating in a cohesive product.
+[LinkedIn is here.](https://www.linkedin.com/in/aditim23/)
 
 ---
 
