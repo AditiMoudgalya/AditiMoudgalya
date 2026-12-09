@@ -1,19 +1,11 @@
 
-<!-- GREEN BANNER STRIP -->
-
-<table width="100%">
-  <tr>
-    <td bgcolor="#1B3D1B" height="40"></td>
-  </tr>
-</table>
-
-<!-- ABOUT ME -->
-
-<h1 align="center">Hello, I am Aditi Moudgalya!</h1>
+<!-- PROFILE BANNER -->
 
 <p align="center">
-  <strong>Associate Product Manager | CSPO</strong>
+  <img src="./banner.svg" width="100%" alt="Hello, I am Aditi Moudgalya!"/>
 </p>
+
+<!-- ABOUT ME -->
 
 <p align="center">
   This is my space to showcase my portfolio and product thinking.
