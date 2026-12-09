@@ -12,7 +12,7 @@
 <!-- ABOUT ME -->
 
 <p align="center">
-  <strong>9 Years of Overall Experience | 1.5 Years in Product Management</strong>
+  <strong>Associate Product Manager | CSPO</strong>
 </p>
 
 <p align="center">
